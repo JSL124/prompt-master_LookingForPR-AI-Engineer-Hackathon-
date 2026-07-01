@@ -4,6 +4,8 @@ A competitive AI prompting game. You're shown a target image. You write a prompt
 
 **Tagline:** Learn what's possible. Master how to achieve it.
 
+<img width="492" height="845" alt="Image" src="https://github.com/user-attachments/assets/0d285742-eb2d-409d-bc3b-d1b422df9fa5" />
+
 **Live:** [prompt-battle-arena.vercel.app](https://prompt-battle-arena.vercel.app/)
 
 > Solo (practice) ships first. Multiplayer (battle) is wired into the architecture from day one and will follow.
